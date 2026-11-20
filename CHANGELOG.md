@@ -2,6 +2,13 @@
 
 ## unreleased
 
+## 0.0.1 - 2026-11-20
+
+### Changed
+
+* ドキュメント lint の `@s2j/docs-linter` を ^1.0.34に更新
+* 開発用 PHPStan / PHPUnit 関連を更新 (`phpstan/phpstan` v2.3.7、`phpunit/phpunit` v13.4.8、`php-code-coverage` v14.5.2)
+
 ## 0.0.1 - 2026-11-07
 
 ### Changed
