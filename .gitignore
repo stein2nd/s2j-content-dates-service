@@ -70,6 +70,7 @@ Thumbs.db
 *.code-workspace
 
 # Editor / agent (local only; shared project rules under .cursor/rules/)
+!.cursor
 !.cursor/*
 !.cursor/rules/
 !.cursor/rules/**
